@@ -1,105 +1,16 @@
 {
-  "Timestamp": "2026-12-16 04:28:53",
+  "Timestamp": "2026-12-16 19:33:26",
   "Student": {
     "Name": "SHAWN SUBIN PHILIP",
     "RollNo": "65",
     "RegNo": "MITS25UCA065"
   },
   "Overall": {
-    "TotalAttended": 341,
-    "TotalHeld": 371,
-    "Percentage": 92,
-    "BunkTill90": 7.0,
-    "BunkTill75": 83.0
+    "TotalAttended": 0,
+    "TotalHeld": 0,
+    "Percentage": 100,
+    "BunkTill90": 0.0,
+    "BunkTill75": 0.0
   },
-  "Subjects": [
-    {
-      "CourseId": "B250904/MA300A",
-      "Code": "MA300A",
-      "Attended": 55,
-      "Held": 61,
-      "Percentage": 90,
-      "BunkTill90": 0,
-      "BunkTill75": 12,
-      "NeededFor90": 1,
-      "NeededFor75": 1
-    },
-    {
-      "CourseId": "B250802/CN320D",
-      "Code": "CN320D",
-      "Attended": 39,
-      "Held": 45,
-      "Percentage": 87,
-      "BunkTill90": 0,
-      "BunkTill75": 7,
-      "NeededFor90": 15,
-      "NeededFor75": 1
-    },
-    {
-      "CourseId": "B250006/AI300E",
-      "Code": "AI300E",
-      "Attended": 48,
-      "Held": 51,
-      "Percentage": 94,
-      "BunkTill90": 2,
-      "BunkTill75": 13,
-      "NeededFor90": 1,
-      "NeededFor75": 1
-    },
-    {
-      "CourseId": "B250908/HU900F",
-      "Code": "HU900F",
-      "Attended": 34,
-      "Held": 37,
-      "Percentage": 92,
-      "BunkTill90": 0,
-      "BunkTill75": 8,
-      "NeededFor90": 1,
-      "NeededFor75": 1
-    },
-    {
-      "CourseId": "B250802/CN310B",
-      "Code": "CN310B",
-      "Attended": 71,
-      "Held": 76,
-      "Percentage": 93,
-      "BunkTill90": 2,
-      "BunkTill75": 18,
-      "NeededFor90": 1,
-      "NeededFor75": 1
-    },
-    {
-      "CourseId": "B250802/CN310C",
-      "Code": "CN310C",
-      "Attended": 78,
-      "Held": 85,
-      "Percentage": 92,
-      "BunkTill90": 1,
-      "BunkTill75": 19,
-      "NeededFor90": 1,
-      "NeededFor75": 1
-    },
-    {
-      "CourseId": "AMH",
-      "Code": "AMH",
-      "Attended": 9,
-      "Held": 9,
-      "Percentage": 100,
-      "BunkTill90": 1,
-      "BunkTill75": 3,
-      "NeededFor90": 1,
-      "NeededFor75": 1
-    },
-    {
-      "CourseId": "AD_H",
-      "Code": "AD_H",
-      "Attended": 7,
-      "Held": 7,
-      "Percentage": 100,
-      "BunkTill90": 0,
-      "BunkTill75": 2,
-      "NeededFor90": 1,
-      "NeededFor75": 1
-    }
-  ]
+  "Subjects": []
 }
